@@ -1,0 +1,21 @@
+.log{
+    align-items: center;
+    width: 100%; 
+    color:white;
+}
+.first{
+    width: 90%;
+
+}
+.center :hover{
+    background-color: white;
+    padding: 10px;
+    
+}
+*{
+    margin-top: 30px;
+}
+.login{
+    background-color: rgb(211, 91, 111);
+
+}
