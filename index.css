@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/*----------------------------------sign-up Page-----------------------------*/
+/*General Styling*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5eee5;
+    color: #212529;
+}
+/*-----------------------Navbar  Styling-------------------------------------------------*/
+.sign-upheader {
+    background-color: #151515;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 5%;
+}
+
+.Logo {
+    color: rgb(245, 240, 240);
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Logo span{
+    color: #e31b23;
+
+}
+.sign-upheader nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.sign-upheader nav a:hover {
+    color: #e31b23;
+}
+
+.login-btn {
+    background-color: #e31b23;
+    color: white;
+    padding: 11px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+/*----------------------------------------------Hero Section---------------------------------------------------*/
+.hero {
+    background-color: #1b1b1b;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px 6%;
+}
+
+.content {
+    width: 50%;
+}
+.content h1 {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin: 18px 0;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.Pizza-img img {
+    width: 820px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+/*------------------------------------------Signup Card----------------------------------------*/
+.signup-card {
+    width: 520px;
+    flex-shrink: 0;
+    background-color: white;
+    color: #212529;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.signup-section {
+    padding: 55px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.signup-card {
+    background-color: white;
+    width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+.signup-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.signup-card p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signup-card label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.signup-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.signup-card button {
+    width: 100%;
+    padding: 14px;
+    background-color: #e31b23;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-text a {
+    color: #e31b23;
+    text-decoration: none;
+}
+/*--------------------------------Footer Section--------------------------------------*/
+/* Footer Styling */
+footer {
+    background-color: #151515;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+footer h2 span {
+    color: #e31b23;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+/*---------------------------------------------Responsive-----------------------------*/
+@media (max-width: 768px) {
+
+    .sign-upheader {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    .Pizza-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .signup-card {
+        width: 100%;
+        max-width: 420px;
+    }
+}

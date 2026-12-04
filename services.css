@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.main-header {
+    height: 90px;
+    background: #171717;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+}
+
+.Logo {
+    color: rgb(245, 240, 240);
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Logo span{
+    color: #e31b23;
+
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0 12px;
+}
+
+.order-btn a {
+    background: #610202;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 13px;
+}
+
+/* Menu Banner */
+.menu-banner {
+    height: 350px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.menu-banner img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-banner::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #00000066;
+}
+
+.banner-text {
+    position: relative;
+    color: white;
+}
+
+.banner-text h1 {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.banner-text p {
+    font-size: 17px;
+}
+/* Menu Section */
+.menu-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.menu-section h3 {
+    color: #ed5423;
+    font-size: 25px;
+    margin: 35px 0 25px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.menu-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.menu-card h4 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.menu-card p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.menu-card span {
+    color: #ed5423;
+    font-weight: bold;
+}
+
+.menu-display {
+    background: #f5f8f8;
+    padding: 50px 10%;
+    display: flex;
+    gap: 30px;
+}
+
+.dish-list {
+    width: 40%;
+}
+
+.dish {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.dish img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+}
+
+.dish-info {
+    flex: 1;
+}
+
+.dish-info h3 {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.dish-info p {
+    font-size: 12px;
+    color: #777;
+    line-height: 1.5;
+}
+
+.dish span {
+    color: #b52b50;
+    font-size: 13px;
+    font-weight: bold;
+}
+.salad-banner {
+    height: 220px;
+    background: #171717;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.salad-banner h2 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.pasta-section {
+    background: #f5f8f8;
+    padding: 60px 10%;
+}
+
+.pasta-section > h2 {
+    text-align: center;
+    font: italic 34px Georgia;
+    margin-bottom: 20px;
+    color: #610202;
+}
+
+.pasta-items {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 60px;
+}
+
+.pasta-item {
+    width: 50%;
+    display: flex;
+    gap: 20px;
+}
+
+.pasta-item img {
+    width: 200px;
+    height: 195px;
+    object-fit: cover;
+}
+
+.pasta-item h3,
+.small-dish h3 {
+    font-size: 16px;
+    color: #555;
+}
+
+.pasta-item h4,
+.small-dish span {
+    color: #b52b50;
+    margin: 10px 0;
+}
+
+.pasta-item p,
+.small-dish p {
+    color: #888;
+    font-size: 13px;
+}
+
+.small-dishes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.small-dish {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.small-dish img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.small-dish div {
+    flex: 1;
+}
+.footer {
+    height: 420px;
+    position: relative;
+    background: #171717;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.footer-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.15;
+}
+
+.footer-content {
+    position: relative;
+    padding: 30px 10px;
+    font-size: 12px;
+}
+
+.footer-logo {
+    width: 100px;
+    height: 70px;
+    background-color: none;
+}
+
+.footer-heading {
+    color: #75bd82;
+    margin: 12px 0 5px;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+    @media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .order-btn a {
+        display: inline-block;
+        padding: 12px 18px;
+    }
+
+    .menu-banner {
+        height: 250px;
+    }
+
+    .banner-text h1 {
+        font-size: 38px;
+    }
+
+    .menu-display,
+    .pasta-items {
+        flex-direction: column;
+    }
+
+    .dish-list,
+    .pasta-item {
+        width: 100%;
+    }
+
+    .menu-card {
+        width: 100%;
+    }
+
+    .small-dishes {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        height: auto;
+    }
+}
+@media (max-width: 480px) 
+{
+
+    .menu-section,
+    .menu-display,
+    .pasta-section {
+        padding: 35px 20px;
+    }
+
+    .pasta-item img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .salad-banner h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+}
